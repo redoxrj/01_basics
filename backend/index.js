@@ -15,6 +15,7 @@ app.use(cors())
 //   "http://localhost:5174" 
 // ];
 
+// also handle/catch gloval eror at the last middleare by crearing gloval error hndler
 // app.use(cors({
 //   origin: function (origin, callback) {
 //     if (!origin || allowedOrigins.includes(origin)) {
